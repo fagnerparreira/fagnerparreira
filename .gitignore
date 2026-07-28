@@ -14,3 +14,4 @@ opa-debug-js
 css/estilo.css
 index.html
 *.html
+!organo/index.html
